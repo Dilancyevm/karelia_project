@@ -1,0 +1,17 @@
+test_district_totals (test_project.ProjectTests.test_district_totals) ... ok
+test_graphs (test_project.ProjectTests.test_graphs) ... ok
+test_map (test_project.ProjectTests.test_map) ... ok
+test_osm_accounting (test_project.ProjectTests.test_osm_accounting) ... ok
+test_population (test_project.ProjectTests.test_population) ... ok
+test_rate (test_project.ProjectTests.test_rate) ... ok
+test_spatial (test_project.ProjectTests.test_spatial) ... ok
+test_tourism (test_project.ProjectTests.test_tourism) ... ok
+test_vacancies (test_project.ProjectTests.test_vacancies) ... ok
+test_wages (test_project.ProjectTests.test_wages) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.344s
+
+OK
+PASS: JS execution (mock DOM/canvas), filters 8578 → 2133 → 702, zoom/reset.
+Проверка JavaScript проведена в Node с заглушками DOM/canvas: доступный локальный Chromium не запустился (бинарник отсутствует). Полноценная браузерная визуальная проверка HTML не выполнена.

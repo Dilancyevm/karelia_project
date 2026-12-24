@@ -1,0 +1,37 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Экономическая активность Карелии</title>
+<style>body{margin:0;font:15px system-ui,Arial,sans-serif;color:#17252e;background:#f5f6f7}header{padding:16px 22px;background:#923826;color:white}header h1{margin:0;font-size:23px}header p{margin:5px 0 0}.layout{display:grid;grid-template-columns:310px 1fr;min-height:75vh}aside{padding:16px;background:white;border-right:1px solid #ccc}label{display:block;margin:10px 0}select,input{font:inherit;width:100%;padding:7px;box-sizing:border-box}button{padding:8px 11px;background:white;border:1px solid #aaa;border-radius:4px;cursor:pointer}canvas{width:100%;height:75vh;display:block;background:#e6eef1;touch-action:none}#detail{overflow-wrap:anywhere;line-height:1.55}small{color:#4a5860}.legend span{display:inline-block;width:12px;height:12px;margin:0 6px 0 0;border-radius:50%}footer{padding:12px 20px}a{color:#7f3020}#count{font-weight:bold;font-size:19px}@media(max-width:700px){.layout{grid-template-columns:1fr}canvas{height:65vh}aside{border:0}}</style>
+<header><h1>Республика Карелия: карта экономических объектов</h1><p>СПбГУ • Сазанкова Арина, Мозоль Инга • Открытые данные</p></header>
+<div class="layout"><aside>
+<label>Сектор<select id="domain"><option value="">Все</option></select></label>
+<label>Категория<select id="category"><option value="">Все</option></select></label>
+<label>Муниципальное образование<select id="district"><option value="">Все</option></select></label>
+<label>Поиск по названию<input id="search" placeholder="Например, гостиница"></label>
+<button id="reset">Сбросить</button> <button id="plus">+</button> <button id="minus">−</button>
+<p id="count"></p><div class="legend" id="legend"></div><hr><h3>Карточка / муниципалитет</h3><div id="detail">Щёлкните по точке или району. Колесо и кнопки изменяют масштаб; перетаскивание двигает карту.</div>
+<p><small>Показаны отобранные записи, а не полный реестр предприятий. Вакансии с неоднозначной или отсутствующей геопривязкой не отображены.</small></p></aside><canvas id="map" aria-label="Интерактивная карта Республики Карелия"></canvas></div>
+<footer>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL 1.0); дамп OSMLab. Вакансии: <a href="https://trudvsem.ru/">Работа России</a>. Население: Правительство Республики Карелия, на 01.01.2025. Условная проекция; расстояния на экране не являются дорожными.</footer>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+'use strict';const D=JSON.parse(document.getElementById('data').textContent), $=x=>document.getElementById(x), c=$('map'),ctx=c.getContext('2d');
+const colors={'Услуги':'#216c91','Туризм':'#bd6c23','Промышленность':'#8c3768','Рынок труда':'#298350'};
+function opts(id,vals){let e=$(id);e.replaceChildren(new Option('Все',''));[...new Set(vals)].sort((a,b)=>a.localeCompare(b,'ru')).forEach(v=>e.add(new Option(v,v)))}
+opts('domain',D.points.map(p=>p[2]));opts('district',D.districts.map(p=>p.district));opts('category',D.points.map(p=>p[3]));
+Object.entries(colors).forEach(([k,v])=>{let div=document.createElement('div'),s=document.createElement('span');s.style.background=v;div.append(s,document.createTextNode(k));$('legend').append(div)});
+let scale=1,ox=0,oy=0,visible=[],hits=[],polys=[],W=0,H=0,base=1;
+function xy(lon,lat){return [(lon-33.5)*.454,(63.6-lat)]}function project(lon,lat){let [x,y]=xy(lon,lat);return [W/2+x*base*scale+ox,H/2+y*base*scale+oy]}
+function resize(){let r=c.getBoundingClientRect();W=r.width;H=r.height;c.width=Math.round(W*devicePixelRatio);c.height=Math.round(H*devicePixelRatio);ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);base=Math.min(W/4.7,H/7.1);draw()}
+function geomPath(g){let p=new Path2D();for(const poly of (g.type==='Polygon'?[g.coordinates]:g.coordinates))for(const ring of poly){ring.forEach(([lon,lat],i)=>{let [x,y]=project(lon,lat);i?p.lineTo(x,y):p.moveTo(x,y)});p.closePath()}return p}
+function filter(){let [d,k,m,s]=['domain','category','district','search'].map(v=>$(v).value);s=s.toLowerCase();visible=D.points.filter(p=>(!d||d===p[2])&&(!k||k===p[3])&&(!m||m===p[5])&&(!s||p[4].toLowerCase().includes(s)));$('count').textContent='Записей на карте: '+visible.length;draw()}
+function draw(){if(!W)return;ctx.clearRect(0,0,W,H);polys=[];for(const f of D.geo.features){let p=geomPath(f.geometry);ctx.fillStyle=f.properties.osm_id===393980?'#edf0e7':f.properties.district===$('district').value?'#f7d8aa':'#f8f7ef';ctx.strokeStyle='#87989a';ctx.lineWidth=1;ctx.fill(p,'evenodd');ctx.stroke(p);if(f.properties.osm_id!==393980)polys.push([p,f.properties.district])}
+hits=[];let rad=scale>2?4:2.5;for(const p of visible){let [x,y]=project(p[0],p[1]);if(x<0||x>W||y<0||y>H)continue;ctx.fillStyle=colors[p[2]]||'#777';ctx.beginPath();ctx.arc(x,y,rad,0,Math.PI*2);ctx.fill();hits.push([x,y,p])}}
+function detail(lines,link){let box=$('detail');box.replaceChildren();for(const line of lines){let d=document.createElement('div');d.textContent=line;box.append(d)}if(link&&/^https:\/\//.test(link)){let a=document.createElement('a');a.textContent='Открыть источник';a.href=link;a.target='_blank';a.rel='noopener';box.append(a)}}
+function pointClick(x,y){let best=null,dist=100;for(const q of hits){let v=(q[0]-x)**2+(q[1]-y)**2;if(v<dist){dist=v;best=q[2]}}if(best){detail([best[4]||'Без названия',best[2]+' / '+best[3],best[5],best[1].toFixed(5)+', '+best[0].toFixed(5)],best[6]);return}for(const [path,name] of polys){if(ctx.isPointInPath(path,x*devicePixelRatio,y*devicePixelRatio,'evenodd')){let m=D.districts.find(r=>r.district===name);if(m)detail([name,'Население: '+m.population_2025,'Услуги OSM: '+m.services_osm,'Туризм OSM: '+m.tourism_osm,'Промышленность OSM: '+m.industry_osm,'Вакансии: '+m.vacancies]);return}}}
+for(const id of ['category','district','search'])$(id).addEventListener('input',filter);
+$('domain').addEventListener('change',()=>{opts('category',D.points.filter(p=>!$('domain').value||p[2]===$('domain').value).map(p=>p[3]));filter()});
+function zoom(f){scale=Math.max(.6,Math.min(25,scale*f));draw()}$('plus').onclick=()=>zoom(1.3);$('minus').onclick=()=>zoom(1/1.3);$('reset').onclick=()=>{scale=1;ox=oy=0;for(let id of ['domain','district','search'])$(id).value='';opts('category',D.points.map(p=>p[3]));filter()};
+c.addEventListener('wheel',e=>{e.preventDefault();zoom(e.deltaY<0?1.18:1/1.18)},{passive:false});let drag=null;
+c.addEventListener('pointerdown',e=>{drag=[e.offsetX,e.offsetY,ox,oy];c.setPointerCapture(e.pointerId)});
+c.addEventListener('pointermove',e=>{if(drag){ox=drag[2]+e.offsetX-drag[0];oy=drag[3]+e.offsetY-drag[1];draw()}});
+c.addEventListener('pointerup',e=>{if(drag&&Math.hypot(e.offsetX-drag[0],e.offsetY-drag[1])<5)pointClick(e.offsetX,e.offsetY);drag=null});
+window.addEventListener('resize',resize);resize();filter();
+</script></html>
