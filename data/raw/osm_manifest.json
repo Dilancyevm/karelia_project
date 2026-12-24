@@ -1,0 +1,17 @@
+{
+  "url": "https://www.osmlab.ru/regions/RU-KR.pbf",
+  "pbf_timestamp": "2026-12-21T14:52:36Z",
+  "pbf_bytes": 259710603,
+  "pbf_sha256": "fa27cb08981a0c8a5726cd5e48840707b545121591206152083a57abcefd72a8",
+  "candidates": 8360,
+  "boundaries": 19,
+  "skipped": {
+    "way_missing_nodes": 969
+  },
+  "supplemental_boundary_ids": [
+    393980,
+    1020359
+  ],
+  "scope": "региональный экстракт OSM; фильтр по выбранным тегам",
+  "reduced_snapshot": true
+}

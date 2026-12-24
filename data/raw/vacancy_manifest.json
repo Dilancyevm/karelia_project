@@ -1,0 +1,220 @@
+{
+  "api": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10",
+  "started_utc": "2026-12-23T18:52:30.106619+00:00",
+  "finished_utc": "2026-12-23T18:54:44.177148+00:00",
+  "page_size": 100,
+  "pages_planned": 26,
+  "page_results": [
+    {
+      "offset": 0,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=0",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "c989063a722e612711d65c20978f35b95436af3cd11766268aec22c2007fc89a"
+    },
+    {
+      "offset": 1,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=1",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "410c0935b49bdb01eac981f0a21e813c1be05c5eb8714f0b6f4a39ce77b99060"
+    },
+    {
+      "offset": 2,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=2",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "fb3cb8db0726992ec8af5b03815732a435dd0c75f3d71bdc49dd6627481e1d05"
+    },
+    {
+      "offset": 3,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=3",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "fb7c0ef1f75afa4ae857c4d5786db1fd38585675af5e452d32fd4de33e5a96e7"
+    },
+    {
+      "offset": 4,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=4",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "65f36a6497593ccac5a200ee858cde81b7166d0603f7aac0e526c012011c9a13"
+    },
+    {
+      "offset": 5,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=5",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "620b4bc22a31f1a425ebaaacbb62ef9d0dbdfe8eb2b982da62baa4bd6f87e785"
+    },
+    {
+      "offset": 6,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=6",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "e52fff2a41f75bef2149499e38ccddab45c737e639a96fed66eca3cf81656a3f"
+    },
+    {
+      "offset": 7,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=7",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "c32e4a372253cf2b15d4a6d857730d5430dd35da1c677d020c5017e567e1764e"
+    },
+    {
+      "offset": 8,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=8",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "95a325945a8d7e5c73279ed4d785216cc278f79ab965b7622c7d189b55f3dc5d"
+    },
+    {
+      "offset": 9,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=9",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "f43c8503edaf9f49e244ce991eddead4f1a57ca78bfc2e66a8ebb05201f4a756"
+    },
+    {
+      "offset": 10,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=10",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "92528e1f8c8ee396d7eed05048bf75a36df76c94d70ae6bd3afc5d2e6a178fe7"
+    },
+    {
+      "offset": 11,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=11",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "22340f36d4f97fc7388c934ea0d2882b6963a9974920deb194e3b40146c3d96d"
+    },
+    {
+      "offset": 12,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=12",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "4052a974bcf1a4d5c3d98f5361815ed0d152d913f4427f059dc43811385c6b21"
+    },
+    {
+      "offset": 13,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=13",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "695d3ab7e1360d3206698ec74bbd03fc486c3d812b9f3951f62fe6cb54fdb317"
+    },
+    {
+      "offset": 14,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=14",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "98c2dc34f4620705690fe67e7e6c32c3eeb2dd63fad03833b2e8c60d1cb5756b"
+    },
+    {
+      "offset": 15,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=15",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "2776ff9439f11e0fde028cc0137d3a5f67017d7fc321b1e05f02cdedc8776be1"
+    },
+    {
+      "offset": 16,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=16",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "e632e7fcebfaba75e52b0ea081596f7834df240522d5275a9ab79b4f6269e65b"
+    },
+    {
+      "offset": 17,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=17",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "6c4dd0219c305bb1095526638de5e1923fb7da865250a8ebf87881092a79fa51"
+    },
+    {
+      "offset": 18,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=18",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "345108927dd6f5b94911bf1fc02938a0c3f617f22c64272284378b46a922cdd2"
+    },
+    {
+      "offset": 19,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=19",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "ad23a483afa735f9e01d0c9c8827fa7bb980a8bd0b4d4c51d1329911ea0062ab"
+    },
+    {
+      "offset": 20,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=20",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "73b14ad54f2e48f493ce7dbd7c85d2bc1f907cc71ac3a6f6df5b72faa99f7a7b"
+    },
+    {
+      "offset": 21,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=21",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "98b3b4723783a0b791100a07f01e872439a3d072e151c0b2ac1c71ac54984f3a"
+    },
+    {
+      "offset": 22,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=22",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "459c4629dcfe362692243fe6107e47cfbbbc1fc250ba8228911d19abe902bb20"
+    },
+    {
+      "offset": 23,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=23",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "d0e1d7e59900756031fe4f57dabc3958b2df854f57883f3fb2a034f87f71b7e0"
+    },
+    {
+      "offset": 24,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=24",
+      "http_status": 200,
+      "total": 2514,
+      "count": 100,
+      "sha256": "811b4b3741bfa93ea3dab482bb122264b36a25ddc71ed138164136e1740aabd5"
+    },
+    {
+      "offset": 25,
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=25",
+      "http_status": 200,
+      "total": 2514,
+      "count": 14,
+      "sha256": "8799269f0b84c05f17085e61963535e4961ef8ef1baaafc16acfaa9802d01a39"
+    }
+  ],
+  "unique_records": 2513,
+  "duplicates": 1,
+  "note": "Динамическая выдача, не атомарная выгрузка. Сохраняются только аналитические поля, без контактов."
+}

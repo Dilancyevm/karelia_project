@@ -1,0 +1,8 @@
+source_id,source,url,data_date,access_date,access_status,collection,scope,limitation
+osm,OSMLab,https://www.osmlab.ru/regions/RU-KR.pbf,2026-12-21,2026-12-23,HTTP 200,Python osmium PBF,Региональный экстракт OSM,Не реестр предприятий; часть линий без узлов; фильтрация по географии
+osm_boundary,OSM API,https://api.openstreetmap.org/api/0.6/relation/393980/full,2026-12-23,2026-12-23,HTTP 200,XML дополнение,Граница Карелии,Данные OSM
+osm_kem,OSM API,https://api.openstreetmap.org/api/0.6/relation/1020359/full,2026-12-23,2026-12-23,HTTP 200,XML дополнение,Кемская граница,Данные OSM
+population,Правовой портал Республики Карелия,https://kodeks.karelia.ru/api/show/407863318,2025-01-01,2026-12-23,HTTP 200,HTML таблица 2 автоматический разбор,18 муниципальных территорий,Дата отличается от OSM
+jobs,Работа России,https://opendata.trudvsem.ru/api/v1/vacancies/region/10?limit=100&offset=0,2026-12-23,2026-12-23,26 страниц HTTP 200,JSON API,Вакансии региона 10,Один портал; динамический снимок; не все записи геопривязаны
+rosstat,Карелиястат — сборник 2026,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,2021–2025,2026-12-23,HTTP 503 непосредственно; текст доступен через индекс,Ручной перенос значений с номерами таблиц,Розница услуги занятость промышленность зарплаты,Часть рядов предварительная
+tourism,Карелиястат — коллективные средства размещения,https://10.rosstat.gov.ru/news/document/292794,2025,2026-12-23,HTTP 503 непосредственно; текст доступен через индекс,Ручной перенос значений,Туризм; пять территорий и регион,Размещённые лица не уникальные туристы

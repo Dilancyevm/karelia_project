@@ -1,0 +1,6 @@
+﻿district_id,district,indicator,value,unit,year,source_url,share_pct,guests_per_resident
+1020358,Петрозаводский,Размещённые лица,232.3,тыс. чел.,2025,https://10.rosstat.gov.ru/news/document/292794,31.7,0.99
+1020370,Сортавальский,Размещённые лица,160.8,тыс. чел.,2025,https://10.rosstat.gov.ru/news/document/292794,21.95,6.85
+1020356,Кондопожский,Размещённые лица,63.1,тыс. чел.,2025,https://10.rosstat.gov.ru/news/document/292794,8.61,2.04
+1020363,Лахденпохский,Размещённые лица,47.3,тыс. чел.,2025,https://10.rosstat.gov.ru/news/document/292794,6.46,4.53
+1020365,Сегежский,Размещённые лица,33.7,тыс. чел.,2025,https://10.rosstat.gov.ru/news/document/292794,4.6,1.1

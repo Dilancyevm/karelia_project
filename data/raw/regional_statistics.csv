@@ -1,0 +1,67 @@
+indicator_id,indicator,unit,year,value,source_url,locator,status
+retail_index,"Оборот розницы, индекс физического объёма",% к пред. году,2021,101.8,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 11.2,published
+retail_index,"Оборот розницы, индекс физического объёма",% к пред. году,2022,90.2,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 11.2,published
+retail_index,"Оборот розницы, индекс физического объёма",% к пред. году,2023,112.2,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 11.2,published
+retail_index,"Оборот розницы, индекс физического объёма",% к пред. году,2024,101.3,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 11.2,published
+retail_index,"Оборот розницы, индекс физического объёма",% к пред. году,2025,105.0,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 11.2,published
+food_index,"Оборот общепита, индекс физического объёма",% к пред. году,2021,108.5,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 1.2,published
+food_index,"Оборот общепита, индекс физического объёма",% к пред. году,2022,107.6,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 1.2,published
+food_index,"Оборот общепита, индекс физического объёма",% к пред. году,2023,129.1,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 1.2,published
+food_index,"Оборот общепита, индекс физического объёма",% к пред. году,2024,111.5,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 1.2,published
+food_index,"Оборот общепита, индекс физического объёма",% к пред. году,2025,110.1,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 1.2,2025 preliminary
+services_index,"Платные услуги, индекс физического объёма",% к пред. году,2021,118.1,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 1.2,published
+services_index,"Платные услуги, индекс физического объёма",% к пред. году,2022,101.8,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 1.2,published
+services_index,"Платные услуги, индекс физического объёма",% к пред. году,2023,104.8,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 1.2,published
+services_index,"Платные услуги, индекс физического объёма",% к пред. году,2024,102.7,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 1.2,published
+services_index,"Платные услуги, индекс физического объёма",% к пред. году,2025,101.6,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 1.2,2025 preliminary
+industry_index,"Промышленное производство, индекс",% к пред. году,2021,101.2,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.1,published
+industry_index,"Промышленное производство, индекс",% к пред. году,2022,93.1,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.1,published
+industry_index,"Промышленное производство, индекс",% к пред. году,2023,100.2,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.1,published
+industry_index,"Промышленное производство, индекс",% к пред. году,2024,98.8,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.1,published
+industry_index,"Промышленное производство, индекс",% к пред. году,2025,94.5,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.1,2025 preliminary
+mining_index,"Добыча полезных ископаемых, индекс",% к пред. году,2021,104.2,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.2,published
+mining_index,"Добыча полезных ископаемых, индекс",% к пред. году,2022,95.3,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.2,published
+mining_index,"Добыча полезных ископаемых, индекс",% к пред. году,2023,101.9,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.2,published
+mining_index,"Добыча полезных ископаемых, индекс",% к пред. году,2024,98.8,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.2,published
+mining_index,"Добыча полезных ископаемых, индекс",% к пред. году,2025,99.3,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.2,2025 preliminary
+manufacturing_index,"Обрабатывающие производства, индекс",% к пред. году,2021,99.8,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.2,published
+manufacturing_index,"Обрабатывающие производства, индекс",% к пред. году,2022,91.1,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.2,published
+manufacturing_index,"Обрабатывающие производства, индекс",% к пред. году,2023,98.2,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.2,published
+manufacturing_index,"Обрабатывающие производства, индекс",% к пред. году,2024,98.9,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.2,published
+manufacturing_index,"Обрабатывающие производства, индекс",% к пред. году,2025,90.5,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.2,2025 preliminary
+unemployment,Уровень безработицы,%,2021,6.7,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.2,published
+unemployment,Уровень безработицы,%,2022,5.8,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.2,published
+unemployment,Уровень безработицы,%,2023,5.3,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.2,published
+unemployment,Уровень безработицы,%,2024,4.1,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.2,published
+unemployment,Уровень безработицы,%,2025,3.0,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.2,published
+labour_force,"Рабочая сила, 15+",тыс. чел.,2021,264.1,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+labour_force,"Рабочая сила, 15+",тыс. чел.,2022,259.4,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+labour_force,"Рабочая сила, 15+",тыс. чел.,2023,259.4,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+labour_force,"Рабочая сила, 15+",тыс. чел.,2024,255.4,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+labour_force,"Рабочая сила, 15+",тыс. чел.,2025,251.1,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+employed,"Занятые, 15+",тыс. чел.,2021,246.5,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+employed,"Занятые, 15+",тыс. чел.,2022,244.3,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+employed,"Занятые, 15+",тыс. чел.,2023,245.5,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+employed,"Занятые, 15+",тыс. чел.,2024,244.8,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+employed,"Занятые, 15+",тыс. чел.,2025,243.7,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+unemployed,"Безработные, 15+",тыс. чел.,2021,17.7,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+unemployed,"Безработные, 15+",тыс. чел.,2022,15.1,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+unemployed,"Безработные, 15+",тыс. чел.,2023,13.8,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+unemployed,"Безработные, 15+",тыс. чел.,2024,10.6,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+unemployed,"Безработные, 15+",тыс. чел.,2025,7.4,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 2.1,published
+retail_turnover,Оборот розничной торговли,млн руб.,2021,152913.8,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 11.1,published
+retail_turnover,Оборот розничной торговли,млн руб.,2022,159686.2,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 11.1,published
+retail_turnover,Оборот розничной торговли,млн руб.,2023,185250.1,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 11.1,published
+retail_turnover,Оборот розничной торговли,млн руб.,2024,199615.0,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 11.1,published
+retail_turnover,Оборот розничной торговли,млн руб.,2025,225679.4,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 11.1,published
+industry_shipments,Промышленная отгрузка,млн руб.,2021,370114,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.1,published
+industry_shipments,Промышленная отгрузка,млн руб.,2022,287388,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.1,published
+industry_shipments,Промышленная отгрузка,млн руб.,2023,294412,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.1,published
+industry_shipments,Промышленная отгрузка,млн руб.,2024,338124,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.1,published
+industry_shipments,Промышленная отгрузка,млн руб.,2025,300717,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 8.1,2025 preliminary
+wage,Среднемесячная номинальная начисленная зарплата,руб.,2023,64778.7,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 3.3,published
+wage,Среднемесячная номинальная начисленная зарплата,руб.,2024,74209.5,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 3.3,published
+wage,Среднемесячная номинальная начисленная зарплата,руб.,2025,82437.9,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 3.3,published
+wage_mining,Зарплата в добыче,руб.,2025,136137.1,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 3.3,published
+wage_manufacturing,Зарплата в обрабатывающих производствах,руб.,2025,83142.5,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 3.3,published
+wage_logging,Зарплата в лесоводстве и лесозаготовках,руб.,2025,90289.1,https://10.rosstat.gov.ru/storage/mediabank/02471_2026.pdf,табл. 3.3,published
